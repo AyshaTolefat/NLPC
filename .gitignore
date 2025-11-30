@@ -1,0 +1,11 @@
+# Python venvs
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data & results (optional, but usually you don't want big files)
+data/
+results/
